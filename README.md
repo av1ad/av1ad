@@ -4,7 +4,7 @@
     <a href="https://www.linkedin.com/in/aviad-churaman/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
     </a>
-    <a href="https://aviadchuraman.com" target="_blank">
+    <a href="https://aviad.us" target="_blank">
       <img src="https://img.shields.io/badge/My Portfolio-purple?style=for-the-badge&logo=files&logoColor=white" alt="Portfolio Badge"/>
     </a>
   </div>
@@ -16,7 +16,7 @@
 I'm a web developer who enjoys building applications using frontend languages and frameworks, with a focus on accessibility and clean design. While my happy place is creating interfaces that users will interact with, I love learning new concepts and ideas! :)
 
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/aviad-churaman-80b248209/) [Email](mailto:aviadchuraman@gmail.com)
-- 📂 Check out my portfolio: [aviadchuraman.com](https://aviadchuraman.com)
+- 📂 Check out my portfolio: [aviad.us](https://aviad.us)
 - 😄 Pronouns: he/him
 
 ## :hammer_and_wrench: Languages and Tools
